@@ -1,0 +1,9 @@
+from rest_framework import serializers
+from .models import Transaction
+
+
+class TransactionSerializer(serializers.ModelSerializer):
+    class Meta:
+        model = Transaction
+        fields = ['id', 'text', 'amount', 'create_at']
+        read_only_fields = ['id', 'create_at']# beacause they are auto-generated

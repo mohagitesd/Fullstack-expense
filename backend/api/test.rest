@@ -1,0 +1,30 @@
+POST http://localhost:8000/api/transactions/
+Content-Type: application/json
+
+{
+    "text": "Salaire Juin",
+    "amount": 5000.00
+}
+
+### GET
+GET http://localhost:8000/api/transactions/
+
+### DELETE
+DELETE http://localhost:8000/api/transactions/3811ac01-e7be-4377-9e97-08281eb562a1/
+
+### PUT (remplace tout l'objet)
+PUT http://localhost:8000/api/transactions/7fe236ca-3859-4414-919c-6b5ec75da8eb/
+Content-Type: application/json
+
+{
+    "text": "Salaire Juillet",
+    "amount": 5500.00
+}
+
+### PATCH ( modifie une partie de l'objet)
+PATCH http://localhost:8000/api/transactions/7fe236ca-3859-4414-919c-6b5ec75da8eb/
+Content-Type: application/json
+
+{
+    "amount": 6000.00
+}
